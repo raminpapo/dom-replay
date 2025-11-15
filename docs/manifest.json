@@ -1,0 +1,769 @@
+{
+  "generator_version": "1.0.0",
+  "generated_at": "2025-11-15T20:50:18.407248",
+  "repo_name": "dom-replay",
+  "repo_source": "http://local_proxy@127.0.0.1:46680/git/raminpapo/dom-replay",
+  "commit_sha": "701380fc36b7d0a10bacfd5843cadf50b71a8fc2",
+  "commit_date": "2024-08-07 21:17:11 +0000",
+  "file_count": 71,
+  "docs_count": 184,
+  "bytes_written": 818263,
+  "timestamps": {
+    "scan_started": "2025-11-15T20:41:00Z",
+    "scan_completed": "2025-11-15T20:50:18.407260"
+  },
+  "summary": {
+    "source_files": 71,
+    "text_files": 70,
+    "binary_files": 6,
+    "generated_lock_files": 3,
+    "documentation_files": 184,
+    "total_documentation_bytes": 818263,
+    "unique_keywords": 804,
+    "folders_documented": 17
+  },
+  "documentation_files": {
+    "doc.md": {
+      "sha256": "064a2caa57f37b85dcdaa1c31fec2529272fd2aca28cdd0a105b24c3c157b521",
+      "size": 901
+    },
+    "keywords.md": {
+      "sha256": "f5c9f2fd54be1b43c45878922f989650e29c50a6ba9773f88e680fb418d94333",
+      "size": 105608
+    },
+    "index.md": {
+      "sha256": "fbc46aab1400016e2130db95c20a39137545161de3247dba3290c64840b2bac7",
+      "size": 3419
+    },
+    "sub.md": {
+      "sha256": "95b74e993e74f2e3dda7811a4241f6cadf606679cd7a0e37daedfd4f0b7c8a47",
+      "size": 180
+    },
+    "verification_report.md": {
+      "sha256": "9b2d65be7ebf297f15191197fd698a8db06b0cc72e39b02f9830c8e94eadb202",
+      "size": 5602
+    },
+    "comprehensive_book.md": {
+      "sha256": "13eb6c3be0e3bc4e59375dc9bbdf255cbc191a54256d340befab7d1a3e4dc249",
+      "size": 10743
+    },
+    "nextjs/middleware.ts_docs.md": {
+      "sha256": "630035cdc38c758b8d021416c17149f765bc42338561704d7ea1f8af0e2ee335",
+      "size": 3365
+    },
+    "nextjs/doc.md": {
+      "sha256": "5e75912aa8362bbe5b131aee99f027cb6bc254dae42cd2166961ce3ec8cbb711",
+      "size": 910
+    },
+    "nextjs/pnpm-lock.yaml_docs.md": {
+      "sha256": "00338acca420bcde96c32985f6c9208eabb886ab376d5da4744bd43e596e457e",
+      "size": 143500
+    },
+    "nextjs/next.config.mjs_kw.md": {
+      "sha256": "44a6c31cbfecab318f1d2f7545ebd0891b66a2193882183afd8e5484d4b1bb7e",
+      "size": 242
+    },
+    "nextjs/components.json_kw.md": {
+      "sha256": "90309b1b8d13ad2102a433ad1c397c98b5921147abc61e8ccee86a51f492460f",
+      "size": 245
+    },
+    "nextjs/components.json_docs.md": {
+      "sha256": "e7251119ae2791543cb6bb5b19dbe5e980172356432111e1d46b44aa0da03313",
+      "size": 1163
+    },
+    "nextjs/tailwind.config.ts_kw.md": {
+      "sha256": "7b84b3fa86338a53669eda77b7f15c82d731f60dd9cec2a1f2a9b7451c12aed1",
+      "size": 489
+    },
+    "nextjs/tsconfig.json_docs.md": {
+      "sha256": "ad4572d06a928450e71cf4bb9127ca08f519a859d8870ae48921265a77f143f3",
+      "size": 1421
+    },
+    "nextjs/package.json_kw.md": {
+      "sha256": "3f24c757f00fc6daf4f75b615869e798ff5a1803239b3806740c20370cc905be",
+      "size": 190
+    },
+    "nextjs/sst-env.d.ts_kw.md": {
+      "sha256": "17ae23670f923047e1f04da222c2a8a1490da50809dad41f6beb9f102a94e5bb",
+      "size": 128
+    },
+    "nextjs/sst-env.d.ts_docs.md": {
+      "sha256": "1d0af7b11912f316030b0a0c9f71bdb00b9e065cccb76ae5ad7fee0104acf73c",
+      "size": 1692
+    },
+    "nextjs/postcss.config.mjs_docs.md": {
+      "sha256": "5b2547177818e4d8d4da61afa88471526c66a9acb45c51bd3b0c53294a44cf92",
+      "size": 663
+    },
+    "nextjs/index.md": {
+      "sha256": "7837ccb668c40c5ba08da7b6d6ea34fbac4dbb80f878b431597ff523d94557c5",
+      "size": 1696
+    },
+    "nextjs/sub.md": {
+      "sha256": "07f4575bbe32d6113c1e4fbdbe9f0ee61499e1f0ee408d902a11ce56779538bb",
+      "size": 4678
+    },
+    "nextjs/tailwind.config.ts_docs.md": {
+      "sha256": "6550b92e32662dbb52281c907097694df00fb732800e8cb8cea20c29be3bf418",
+      "size": 3957
+    },
+    "nextjs/package.json_docs.md": {
+      "sha256": "63e45f3a92bf0ce4ec07b14c0a1ee1cf3f8d6d083fbac4c7d601660eb04a5b96",
+      "size": 1941
+    },
+    "nextjs/pnpm-lock.yaml_kw.md": {
+      "sha256": "330eff63d2406f55adae85a63115cbbd87568b9ca0b1b50a0564418eadfaef2a",
+      "size": 2724
+    },
+    "nextjs/tsconfig.json_kw.md": {
+      "sha256": "9bbde1a7ce0bb0f59cbfa17cd4e2cf40c3c07baec2ff14d0ea60323f3087208c",
+      "size": 679
+    },
+    "nextjs/postcss.config.mjs_kw.md": {
+      "sha256": "d439725ad39211816bc59c39b71152f2966ac8410d57441cb9e8f7b8ccfcc860",
+      "size": 261
+    },
+    "nextjs/next.config.mjs_docs.md": {
+      "sha256": "7161c252c5d27e550a7c1ab2a3494f09423d7be99e89acac9adef388a0bc0b7b",
+      "size": 751
+    },
+    "nextjs/middleware.ts_kw.md": {
+      "sha256": "233348876723b2b7f1f32de8bef680c79bb01d77a958b5d73be2d37c92764493",
+      "size": 1517
+    },
+    "nextjs/app/doc.md": {
+      "sha256": "a96a3fa0f813b8c61f499a3b647f6de4b1500132a798a4ecca01211c531734a8",
+      "size": 911
+    },
+    "nextjs/app/layout.tsx_docs.md": {
+      "sha256": "db2fa72a79ecc6c2302ce7768bdee01c7fc818d4827de95b87099cac526e1e62",
+      "size": 2823
+    },
+    "nextjs/app/globals.css_docs.md": {
+      "sha256": "82339a8b35a28bc66e84e8e6dd2eb333573aae9f7da444f55423cf51f0e28c49",
+      "size": 1478
+    },
+    "nextjs/app/globals.css_kw.md": {
+      "sha256": "e1e0fabd471ba84d27372eceec23f15f918b2ce18bc36102df7072cc94fce9fe",
+      "size": 125
+    },
+    "nextjs/app/page.tsx_docs.md": {
+      "sha256": "213e1a38dda1767089ca5565e47265f06908976830c88f8098c11cd87d220aaa",
+      "size": 1795
+    },
+    "nextjs/app/types.ts_kw.md": {
+      "sha256": "197b59d5b3ef236307d8ecce6b736db816e2e07fcf8ee31b730da4c340ea62b0",
+      "size": 1500
+    },
+    "nextjs/app/index.md": {
+      "sha256": "a4e89d1bb193520bf64ca82c2d9af3de9c6170063f9e5be7e383d6bb46e78bf2",
+      "size": 770
+    },
+    "nextjs/app/sub.md": {
+      "sha256": "f21dbb2dfdb2a0cec5d7c6fcacf7b013838264600a83d626d68104a5338bb6e8",
+      "size": 2005
+    },
+    "nextjs/app/types.ts_docs.md": {
+      "sha256": "cade1cd9e8613c7c4f3a5f6f57319a6484de3615a51cf42e38df70c63ad9d0bf",
+      "size": 3995
+    },
+    "nextjs/app/page.tsx_kw.md": {
+      "sha256": "17a56cdfd31d6620b926ea92c36f3c7a2e975c482b9cb803abe9c5eb9b78a637",
+      "size": 233
+    },
+    "nextjs/app/layout.tsx_kw.md": {
+      "sha256": "9c34293ea948b2af831eccc2eb1f13a16462890dd24aa51988e9af88f1a7d561",
+      "size": 1183
+    },
+    "nextjs/app/[symbol]/domClient.tsx_docs.md": {
+      "sha256": "9a160fe641234ef6cf10e9a6eec8c263a8a53d81f6547ba9b6862063ee785c5e",
+      "size": 5346
+    },
+    "nextjs/app/[symbol]/doc.md": {
+      "sha256": "7f9398a5473e80795a7e3d10116f4f8e47ce07c9abb4c7455fa0b0056aa4d074",
+      "size": 1767
+    },
+    "nextjs/app/[symbol]/definitions.ts_kw.md": {
+      "sha256": "57afdaa4d0f88f778602947af609fea5e43b1f6b861920895bdbb4824e87f3aa",
+      "size": 240
+    },
+    "nextjs/app/[symbol]/dom.tsx_docs.md": {
+      "sha256": "3ae21bfefd9054789c3a7bcd3fcf6eb0c841ebec02b00eac6f86721d109b7b01",
+      "size": 2333
+    },
+    "nextjs/app/[symbol]/dom.tsx_kw.md": {
+      "sha256": "6e2adfff1165062050cb7fd16b34b41d55d913849de5b0adcd814b5097df3439",
+      "size": 943
+    },
+    "nextjs/app/[symbol]/modal.tsx_docs.md": {
+      "sha256": "b78a2c08c6c76a3434b84f7ee41e9dba7ba2b8c96e6c462ecb536ab355657457",
+      "size": 6182
+    },
+    "nextjs/app/[symbol]/instruments.ts_kw.md": {
+      "sha256": "fcec29eef9194c9042d2f48c38853dc6581545048a529c939d24beda9b434a54",
+      "size": 189
+    },
+    "nextjs/app/[symbol]/accountValue.tsx_docs.md": {
+      "sha256": "61f09b56e85851efc9e85b713ef7c02841984d593875b4bbb1ce6f92b931c379",
+      "size": 2525
+    },
+    "nextjs/app/[symbol]/instrumentBox.tsx_docs.md": {
+      "sha256": "6b14f68fc29c5e5d8c012b4aa0f1892d8aeccc373ee5bf00d8a9d07b75d68b0c",
+      "size": 4082
+    },
+    "nextjs/app/[symbol]/time-picker-demo.tsx_kw.md": {
+      "sha256": "1bf72c6b05eecc097e2e884048efc406d465114ba6193c4ff47c781fca79c895",
+      "size": 1453
+    },
+    "nextjs/app/[symbol]/modal.tsx_kw.md": {
+      "sha256": "54e218864bbb06d2c220a274458f8f5d7d1c4e79fe8368bffd94bf6c0574c975",
+      "size": 3470
+    },
+    "nextjs/app/[symbol]/page.tsx_docs.md": {
+      "sha256": "a6ba6900b000d9a00d94288bf8f97757920667cae6d63b569e228d2a7a9e1c22",
+      "size": 3883
+    },
+    "nextjs/app/[symbol]/time-picker-demo.tsx_docs.md": {
+      "sha256": "5a4372ebf3a9c54f3e84f202a1f0b9933e9639cefc58480b58ed02b007ca313b",
+      "size": 3711
+    },
+    "nextjs/app/[symbol]/instrumentBox.tsx_kw.md": {
+      "sha256": "3623c4b3e87733bbf5a6a149edd50d1a2703ff44d1e3d75404716c2ad7311c6d",
+      "size": 2008
+    },
+    "nextjs/app/[symbol]/accountValue.tsx_kw.md": {
+      "sha256": "54e90e83c167e373371807fb5a9be941c82f8a57a3b11fc56e5d412df7f8b8d7",
+      "size": 679
+    },
+    "nextjs/app/[symbol]/index.md": {
+      "sha256": "b6a87881382e7328757c0b9ec922c2f135e3dd976741a009d16c2fcc22df4e0c",
+      "size": 1642
+    },
+    "nextjs/app/[symbol]/sub.md": {
+      "sha256": "9f6342873ade1b822afecb36c4345149de294a014e7e9a0856df20af6c154f01",
+      "size": 188
+    },
+    "nextjs/app/[symbol]/instruments.ts_docs.md": {
+      "sha256": "f0a57124bf2c3e16cf0250af6b04f59dd4b392cd21f451989f916db75e17965a",
+      "size": 2387
+    },
+    "nextjs/app/[symbol]/domClient.tsx_kw.md": {
+      "sha256": "29f6a3b1fde453c9fdccc2f97e0691373df3e9e1740c46250ed6f5cf86ebcc2e",
+      "size": 3121
+    },
+    "nextjs/app/[symbol]/page.tsx_kw.md": {
+      "sha256": "2bf1a3c79a5a12052008fa2a89427d124e8f98428c34b06d2c21de3ca3285ad7",
+      "size": 1506
+    },
+    "nextjs/app/[symbol]/definitions.ts_docs.md": {
+      "sha256": "f09f69faa94ee8b51559a3ae4b1e70088033534a41fb735aa2eb47353c094bad",
+      "size": 2003
+    },
+    "nextjs/app/[symbol]/hooks/doc.md": {
+      "sha256": "088c986858bf515c39a61558276d6ace8563ab7366f7e4c439fb78e031ccbabc",
+      "size": 942
+    },
+    "nextjs/app/[symbol]/hooks/useWebSocketConnection.ts_kw.md": {
+      "sha256": "bd367f873c304cc7fc00b82de68fc9937859a06e5db8cf69eb84c1fae6b68b10",
+      "size": 1428
+    },
+    "nextjs/app/[symbol]/hooks/useDomScroll.ts_kw.md": {
+      "sha256": "590f9ddfe276404a37f390cad157e5b51966beb48d8d2d24c8ca1ade47321736",
+      "size": 1330
+    },
+    "nextjs/app/[symbol]/hooks/useDomScroll.ts_docs.md": {
+      "sha256": "03a93fa6d0060f946dd1eafbce43c2bbefb5655b1d086b234f5b394bfdbebcc5",
+      "size": 3525
+    },
+    "nextjs/app/[symbol]/hooks/useWebSocketConnection.ts_docs.md": {
+      "sha256": "766d54b2a508445a92787c7b9c2b75ff92ddd86b674fa4fc481f5d6178acdccd",
+      "size": 3798
+    },
+    "nextjs/app/[symbol]/hooks/index.md": {
+      "sha256": "bce397ac7002ebd181c7418d4b03278240293582974f48f084542bde54fd38e1",
+      "size": 587
+    },
+    "nextjs/app/[symbol]/hooks/sub.md": {
+      "sha256": "af63b100ff7c4d046feb1a0981e2d0792d2e061b10312ba77d68b2f883f1a60e",
+      "size": 182
+    },
+    "nextjs/app/[symbol]/utils/doc.md": {
+      "sha256": "35d850566773d2c8a8d7cee89f530d399f657e1320dac3e9d6350de6ae859888",
+      "size": 928
+    },
+    "nextjs/app/[symbol]/utils/lowest.ts_kw.md": {
+      "sha256": "5b8c7461039a4bf854834335d85614e7d8cc44d538a0ff955f87d225414dc53d",
+      "size": 460
+    },
+    "nextjs/app/[symbol]/utils/highest.ts_kw.md": {
+      "sha256": "174a67f62ea333904888e95a8ad39b3c5ade7223e82dbb49757a7e0f2d5795ae",
+      "size": 463
+    },
+    "nextjs/app/[symbol]/utils/highest.ts_docs.md": {
+      "sha256": "a571bb405a2b892ac80f5e733152553b8adbe1bb2423d419f2daad7a8f68a05a",
+      "size": 1903
+    },
+    "nextjs/app/[symbol]/utils/lowest.ts_docs.md": {
+      "sha256": "33fe246f17622b3cf818310f9358b1bee8361cf2fecd745c8d9813c719cf7b1e",
+      "size": 1897
+    },
+    "nextjs/app/[symbol]/utils/index.md": {
+      "sha256": "67c59ee9d3a5fdb16c851eead682b00b9a5326c7308bdeb222727ef9e7d9694a",
+      "size": 521
+    },
+    "nextjs/app/[symbol]/utils/sub.md": {
+      "sha256": "c16adac7fd603a28e53748bccbb0573d81e2a95dbce6c97af2272c187a63bb46",
+      "size": 182
+    },
+    "nextjs/app/[symbol]/priceRow/doc.md": {
+      "sha256": "3755891132ca0cdb4a7541864f81394fffe4c2bab1e0e81337b20983beabb27a",
+      "size": 934
+    },
+    "nextjs/app/[symbol]/priceRow/price.tsx_docs.md": {
+      "sha256": "d19504c840ba6c6cdfe09b83ffa248319519dead9f1a017e44238c08edb79982",
+      "size": 2204
+    },
+    "nextjs/app/[symbol]/priceRow/depth.tsx_kw.md": {
+      "sha256": "eab24fd42c713c3f273fd636547d58196677ae1762d7af8cb5a79a693298cbba",
+      "size": 637
+    },
+    "nextjs/app/[symbol]/priceRow/price.tsx_kw.md": {
+      "sha256": "a6bf8e871d8b075c279548a80b91fcd13aadeb94187eee95abd343d64ada8607",
+      "size": 516
+    },
+    "nextjs/app/[symbol]/priceRow/marketOrders.tsx_docs.md": {
+      "sha256": "ac4ac0a702e626455d2eedcb87d89e93e096eb7ae61d189b01c6480f76af7b34",
+      "size": 2091
+    },
+    "nextjs/app/[symbol]/priceRow/depth.tsx_docs.md": {
+      "sha256": "76607032cbdd9c466a94af600920b47b419f167552c84282ca4280b24f770f33",
+      "size": 3189
+    },
+    "nextjs/app/[symbol]/priceRow/index.md": {
+      "sha256": "133a9570b52cad3eb12ccb5777aa9fc2b473553644fce607cdb626a40673ce08",
+      "size": 716
+    },
+    "nextjs/app/[symbol]/priceRow/sub.md": {
+      "sha256": "7272af4847dad61bf9faa4ea1fc79667fe81d5ecc628a9435c6ad6139a08db04",
+      "size": 188
+    },
+    "nextjs/app/[symbol]/priceRow/priceRow.tsx_kw.md": {
+      "sha256": "53fc16a8296cce4ef88964ee9f3c99e532438b6edf3796798ee3fa7016417b9e",
+      "size": 2068
+    },
+    "nextjs/app/[symbol]/priceRow/priceRow.tsx_docs.md": {
+      "sha256": "b67e4b3ce2b45409060f97e2a2554bef20f2f35c1e6f53b437d6b00c9d9943f7",
+      "size": 4243
+    },
+    "nextjs/app/[symbol]/priceRow/marketOrders.tsx_kw.md": {
+      "sha256": "fecdcfa7e192fe100f5c9717421d1ab32071056731e5337d0eb4de8562684183",
+      "size": 411
+    },
+    "nextjs/app/[symbol]/reducer/doc.md": {
+      "sha256": "b85b27f3a714dd696d269f0a4afa9ae343943868556d709cf4d0f41a19968092",
+      "size": 1724
+    },
+    "nextjs/app/[symbol]/reducer/bidLimit.ts_kw.md": {
+      "sha256": "751fb2f2ce9bee8971860c718caef1d037f96dd2c5c4fd4cabc4cbf17445a36e",
+      "size": 537
+    },
+    "nextjs/app/[symbol]/reducer/reducer.ts_kw.md": {
+      "sha256": "405982fa6aa4da8a1fe2736faea2c1277761e58aaa92072d55e4ab605698b21f",
+      "size": 1382
+    },
+    "nextjs/app/[symbol]/reducer/bidLimit.ts_docs.md": {
+      "sha256": "36ac3f24314bc2e2ce99fdde9201334d71f4efecf9f63419073b04558eeed601",
+      "size": 3052
+    },
+    "nextjs/app/[symbol]/reducer/executeTrade.ts_docs.md": {
+      "sha256": "a7bf593eb4bf66edc4a9240cb5f3504a76cf28bdb39640ebf96866e6eff29a98",
+      "size": 3782
+    },
+    "nextjs/app/[symbol]/reducer/executeTrade.ts_kw.md": {
+      "sha256": "7fb8617327d802d5595c40a00534027bec3e72e6f7e7234185080a4f91e8a5dd",
+      "size": 1289
+    },
+    "nextjs/app/[symbol]/reducer/updateDepth.ts_kw.md": {
+      "sha256": "0d0fb6e483e17ed3a15f4bb63618c7d764c004a2106575d869469155362dd1b1",
+      "size": 947
+    },
+    "nextjs/app/[symbol]/reducer/updateDepth.ts_docs.md": {
+      "sha256": "d25d89846847947a28e15568ec2ec15edb10c1311bd7f0cff78c9ebb6706d8eb",
+      "size": 3852
+    },
+    "nextjs/app/[symbol]/reducer/updateInitial.ts_docs.md": {
+      "sha256": "ec7e9bece8229743830aa7116e586da86607e0a0168a24b7f469acb54d57e8e2",
+      "size": 3995
+    },
+    "nextjs/app/[symbol]/reducer/sellLimit.ts_kw.md": {
+      "sha256": "d45da047ea608102309fcb2f397cc06195f001b3506ba6e32274106cbe1ed793",
+      "size": 544
+    },
+    "nextjs/app/[symbol]/reducer/sellLimit.ts_docs.md": {
+      "sha256": "a69b722178781e13927055a118057b8d2c80b673503e504c725c193f843716dd",
+      "size": 3095
+    },
+    "nextjs/app/[symbol]/reducer/updateInitial.ts_kw.md": {
+      "sha256": "32f37140f9e3e4beff542decf07c27b748aebe9bc7be18242ddf4fef20353f74",
+      "size": 1334
+    },
+    "nextjs/app/[symbol]/reducer/index.md": {
+      "sha256": "6478c29b1a3e3891549d07aaf2673c25f7c03fe9235105d05cd36b700db6dd80",
+      "size": 925
+    },
+    "nextjs/app/[symbol]/reducer/sub.md": {
+      "sha256": "62a859895f6e392d5b3ad4cb25a45570793fb8b4bd866a09dbe8d25feb3ccff2",
+      "size": 186
+    },
+    "nextjs/app/[symbol]/reducer/reducer.ts_docs.md": {
+      "sha256": "3c2a6d2fa17c307cb27ceb98d739b31370a7428fafc9462af8cb378ef04d1d9b",
+      "size": 3201
+    },
+    "nextjs/lib/doc.md": {
+      "sha256": "7cb80db0bd8cac81b117b5e6ae9cea3cd09024c7372ab59f8b49641011f8aa75",
+      "size": 911
+    },
+    "nextjs/lib/utils.ts_kw.md": {
+      "sha256": "3c51f00245ee44e56dc1fc8146e4600d1e464ff731d30d7ca369b2f1f8300298",
+      "size": 397
+    },
+    "nextjs/lib/index.md": {
+      "sha256": "496ed937ad59f30e3caff7cbe046c76198232462df509133e3361dbc12346ac9",
+      "size": 395
+    },
+    "nextjs/lib/sub.md": {
+      "sha256": "83794f6abb52c0cd8ef2c09a7ae513a673436fb12fdbb99067985ed36095f787",
+      "size": 399
+    },
+    "nextjs/lib/utils.ts_docs.md": {
+      "sha256": "88b8d98259c581fb1bc7e319eee27346526921726570d26de212ef358f561bfd",
+      "size": 1811
+    },
+    "nextjs/components/doc.md": {
+      "sha256": "7363c4bdd78e8a9829f215ef0a50e99ad7f6fb6d91992a84c29e528863f6da19",
+      "size": 937
+    },
+    "nextjs/components/index.md": {
+      "sha256": "c3a0ee7eff0269d78f566faba8d378eeaf4683fbfbf5e21cc8afaece074f5cf4",
+      "size": 464
+    },
+    "nextjs/components/sub.md": {
+      "sha256": "2b8959aab30efa0f109d93a80362804b2517896a9bba198dd4a86a662eb19ef3",
+      "size": 192
+    },
+    "nextjs/components/ui/doc.md": {
+      "sha256": "ef73be572e5e15d36e3b4718f62c5a9dab91fc806fe9ef082d0ea44c5e5df45c",
+      "size": 932
+    },
+    "nextjs/components/ui/command.tsx_kw.md": {
+      "sha256": "9be598f181b06393d45e75ccf07585a11d5a5f4a0a61a171247d362f851c0223",
+      "size": 1991
+    },
+    "nextjs/components/ui/time-picker-input.tsx_kw.md": {
+      "sha256": "4925b7898d7c98439e35fc354aa704aa78f2acfaafdb3b028bd30d29cd3dc068",
+      "size": 2330
+    },
+    "nextjs/components/ui/select.tsx_docs.md": {
+      "sha256": "3dd17a74682f5fb7ccd78a58dc3773d526f26ff15e0d8c144836fc1665253383",
+      "size": 7451
+    },
+    "nextjs/components/ui/dialog.tsx_kw.md": {
+      "sha256": "197bd15bd1fdcd88389da0d39933b215d696cc904bc3c1626706d8d64ab758bf",
+      "size": 1757
+    },
+    "nextjs/components/ui/time-picker-input.tsx_docs.md": {
+      "sha256": "ebae8213f27e4cb0fce329c5577eae6b2d8b05d330d8bc22ef2f8ea8c01da773",
+      "size": 4875
+    },
+    "nextjs/components/ui/select.tsx_kw.md": {
+      "sha256": "c28d9f0dff369196ae2fecf47f8df54612b1d861c2ee71a5131a61b4dc66614c",
+      "size": 2355
+    },
+    "nextjs/components/ui/command.tsx_docs.md": {
+      "sha256": "cfe768c48c1beab7dda07f7955174a7876d8e3b036fdf9093e61150f2c3dc900",
+      "size": 6787
+    },
+    "nextjs/components/ui/label.tsx_docs.md": {
+      "sha256": "fc8b230a0ec67258782424fe258d5366586e5555bd7655f894c30f092d6e2baa",
+      "size": 2550
+    },
+    "nextjs/components/ui/time-picker-utils.tsx_docs.md": {
+      "sha256": "a9d371011fea0940721a6e9363c7ced1ac38e5c8f295d3b38ae93e6fe9d77079",
+      "size": 5946
+    },
+    "nextjs/components/ui/popover.tsx_kw.md": {
+      "sha256": "c1a3fbbb5d299aa5fcad92a1afe9f57e0a1486e8085f20dd65997f77afe2c084",
+      "size": 1156
+    },
+    "nextjs/components/ui/time-picker-utils.tsx_kw.md": {
+      "sha256": "c20fa182d0b63d2657cba7fbdb0975a3f559c17570f3a54b36a326483accd57a",
+      "size": 1853
+    },
+    "nextjs/components/ui/button.tsx_kw.md": {
+      "sha256": "d8fd03bf3c13231d7cfbf23fa080f87c67415c2958829425d49fbc4b26e7ef0e",
+      "size": 1048
+    },
+    "nextjs/components/ui/index.md": {
+      "sha256": "35bbf7e9de9eb71ad8ff0fe285e39b9dade3ccdf207283f95002e7460fb31547",
+      "size": 1286
+    },
+    "nextjs/components/ui/button.tsx_docs.md": {
+      "sha256": "912927cbca086eb5a2fff2f7b9f23a1051232b872aaeef6bbe08f6fbe99c6471",
+      "size": 3666
+    },
+    "nextjs/components/ui/sub.md": {
+      "sha256": "e2f2fb06a3e56dbf7fcf54a0f9672a6d4ac767caf6c4c81df693b961f910742d",
+      "size": 8560
+    },
+    "nextjs/components/ui/calendar.tsx_docs.md": {
+      "sha256": "b6706191d5e08d9c1144052b17f68fda69ff29c61390a10c4c98c29afa7ae007",
+      "size": 4483
+    },
+    "nextjs/components/ui/input.tsx_docs.md": {
+      "sha256": "fa3ef8e67a101a67a9fd426dcdadd57dc2849aeb8d5ea0a23e868193d3a8e49c",
+      "size": 2595
+    },
+    "nextjs/components/ui/calendar.tsx_kw.md": {
+      "sha256": "6aff462e40ca628077e1b1f28040d6ef829083f68c814f29a7253fc4f5c636b5",
+      "size": 1235
+    },
+    "nextjs/components/ui/label.tsx_kw.md": {
+      "sha256": "e4e19811b391c96f65bfc650eab32a2b533f7de04e815caacba4ac5464aec0d3",
+      "size": 1007
+    },
+    "nextjs/components/ui/input.tsx_kw.md": {
+      "sha256": "2d7ff94ffaf4ff08857c09c02c1fc4b85f053e01406d9488a8ad4bd45e32afe7",
+      "size": 571
+    },
+    "nextjs/components/ui/popover.tsx_docs.md": {
+      "sha256": "055446fcfb6aa1545e4dcd0b56e1972de1dbda317629a72709a6f5c2c738f0da",
+      "size": 3051
+    },
+    "nextjs/components/ui/dialog.tsx_docs.md": {
+      "sha256": "c12555269e013433219c96b2a9971cf9fecc1bdc9a9b52f0b9077614a660e372",
+      "size": 5694
+    },
+    "nextjs/public/site.webmanifest_kw.md": {
+      "sha256": "ffe93c519105359775987b424a7fd3c18587d5a17ca0ac828f3d7dc24f9688fe",
+      "size": 127
+    },
+    "nextjs/public/doc.md": {
+      "sha256": "55e21d81b4b3353587f22f5ea4f42626a5dc0ba4089029a916392729b05d9a3b",
+      "size": 917
+    },
+    "nextjs/public/site.webmanifest_docs.md": {
+      "sha256": "54b3eb1f2adef06e324e593b3fbaa1f2b2907ed7d527cbf1df1ce2fce6e97586",
+      "size": 799
+    },
+    "nextjs/public/index.md": {
+      "sha256": "b019f288f4fe30949695309d9a889c71b72c4780bf284a5d92467ce36cfb5020",
+      "size": 443
+    },
+    "nextjs/public/sub.md": {
+      "sha256": "234c3723f972feb3f2ed38ba3124b97845f0fe25b90144eafeb496e28b6266b7",
+      "size": 246
+    },
+    "websocket/doc.md": {
+      "sha256": "3520388a9d57a42dc4e74bca139841504b3451d37ac4b27ec5249fa694da3a39",
+      "size": 939
+    },
+    "websocket/Cargo.toml_docs.md": {
+      "sha256": "e24920ad9cf863946db5484abd2def70647b35ed294d18db86e514a72c76f737",
+      "size": 1364
+    },
+    "websocket/Cargo.lock_docs.md": {
+      "sha256": "264f3af35510ff00ec9241bd8b7cbb4167d1865feb1bb901e7ed43b7c03c2d97",
+      "size": 2416
+    },
+    "websocket/Cargo.lock_kw.md": {
+      "sha256": "1cb121af40f61a3cd095cb923d710d64b3f3b2c0e67119409a9c38baf639d422",
+      "size": 226
+    },
+    "websocket/index.md": {
+      "sha256": "11bc99eea49a294065b8903722b7e6743321933e9c8595c0a8f4a1a902ef908b",
+      "size": 609
+    },
+    "websocket/sub.md": {
+      "sha256": "b00998b7f4a9e7995dc2ef203217874d487532236126d6acb63c43d74c7ca725",
+      "size": 338
+    },
+    "websocket/Cargo.toml_kw.md": {
+      "sha256": "4ff7dd17b1c692dab1f192d39ee00443a8c46ed28e0e6849f7fddecf9610c4ee",
+      "size": 122
+    },
+    "websocket/src/doc.md": {
+      "sha256": "1fdb3446918b6e650072bd1bb02012b599d195c92f4a5bc5dd7d9ffda454120e",
+      "size": 1593
+    },
+    "websocket/src/handle_default.rs_docs.md": {
+      "sha256": "cafe5a2b756ce346a2003eeac4fc43e3f7047110707dd0a59aaacc905ff06d53",
+      "size": 5928
+    },
+    "websocket/src/utils.rs_docs.md": {
+      "sha256": "fcbc7a4b1ccdaf629e121ef0c34a9ef2f4c8b19d4c7b3a2e79be3225b03e42f8",
+      "size": 4304
+    },
+    "websocket/src/utils.rs_kw.md": {
+      "sha256": "001fa2a48e5915a84d3e8b0b239a7ee050b9c613932842528d624e9a46163019",
+      "size": 2085
+    },
+    "websocket/src/main.rs_docs.md": {
+      "sha256": "d3a45548c7acb3b0e470affbaa68e44ca94c6f3f34549c1fa4e2f89b47fbb8d4",
+      "size": 3057
+    },
+    "websocket/src/lib.rs_docs.md": {
+      "sha256": "f2fc42b811a1ee7ecdf778676555bcfb7cb53a7994a0c26467e4740b8a364ab1",
+      "size": 2334
+    },
+    "websocket/src/lib.rs_kw.md": {
+      "sha256": "cd9dbd17291123686a8eed4a9a50e40ae4f5c82d4e1d74deb4b60517bd68c6cb",
+      "size": 960
+    },
+    "websocket/src/handle_default.rs_kw.md": {
+      "sha256": "627df4fe6defc4dd43fe00c1b4d8e4effda36cf8e8195fadd927f2a87e55bd16",
+      "size": 1905
+    },
+    "websocket/src/index.md": {
+      "sha256": "5a2053c38fd18f421027d809e9eb42f210c606d80c53e596a46c2eeb732f86d0",
+      "size": 763
+    },
+    "websocket/src/sub.md": {
+      "sha256": "cef541f2424a26b0f9fd57fc15d4e3d8529233fbaba580ca12f28a09ab3a06d2",
+      "size": 3511
+    },
+    "websocket/src/main.rs_kw.md": {
+      "sha256": "ac4b1a4d3c1ff5463f6013c7688d9f3b886097836db7e3d587f0919582be4cd2",
+      "size": 909
+    },
+    "websocket/src/handle_default/doc.md": {
+      "sha256": "08359a6fdc0581421260e37ae95a62fb933d7874011f3b1555414a4d1e757f87",
+      "size": 963
+    },
+    "websocket/src/handle_default/send_data.rs_kw.md": {
+      "sha256": "48918cc2ab830e055f5c4982341aaeb0c20dbf7cfc8e1681c0ff86c80ee16019",
+      "size": 1646
+    },
+    "websocket/src/handle_default/get_data.rs_docs.md": {
+      "sha256": "3e8e8595a980e4791e296a1317e7047e9fc180bbacefac181cd88ba50939c6b8",
+      "size": 3475
+    },
+    "websocket/src/handle_default/get_data.rs_kw.md": {
+      "sha256": "1ea0b3e25e38ce029a2f00a31bea9073b01e361bfdafd19fa55e2759f59564f6",
+      "size": 1327
+    },
+    "websocket/src/handle_default/send_data.rs_docs.md": {
+      "sha256": "118622de3769ce0a877b5a86450488fb9da4bc7967b738be58b0fdd2299c3b6b",
+      "size": 4570
+    },
+    "websocket/src/handle_default/index.md": {
+      "sha256": "4f7a9ba9d20d459660492ad7c1abe25df788cc0180a7ce00a6751a06bd4997bc",
+      "size": 532
+    },
+    "websocket/src/handle_default/sub.md": {
+      "sha256": "699064568399558590b39819b3a61d4cd9506d94d04443f770b5d42401c74c84",
+      "size": 1971
+    },
+    "local_helpers/doc.md": {
+      "sha256": "b6cb1056b11fefbbd4a74a1bcf0160c876eb703b29e06c3dc79b51b9a3bed84c",
+      "size": 924
+    },
+    "local_helpers/get_instruments.py_docs.md": {
+      "sha256": "e05d43c66657aae13bfaede13b285eab1903f5c52059f3b1adbd9e58da2b8445",
+      "size": 882
+    },
+    "local_helpers/get_instruments.py_kw.md": {
+      "sha256": "053b28baeb220d508c50eb193128082bff76b5a73cfc7984482e6c42a46bc38c",
+      "size": 489
+    },
+    "local_helpers/index.md": {
+      "sha256": "a86631be68e28d4c3849cc56ce910ddbdaf916356a0eba2234049bea2f840929",
+      "size": 415
+    },
+    "local_helpers/sub.md": {
+      "sha256": "ba7b362c93d2751c3a8db988c06c13c3c5000afd38044613867943db8e57846c",
+      "size": 571
+    },
+    "root/README.md_kw.md": {
+      "sha256": "d66c24758ad6d362273a43309b52a15db0585bdfa47ef6657c2dd4710c45001b",
+      "size": 2617
+    },
+    "root/doc.md": {
+      "sha256": "19f41329bab8e3316049c743ae1c0387e0ae52af81119abfe2b88d2a8c88b829",
+      "size": 1295
+    },
+    "root/pnpm-lock.yaml_docs.md": {
+      "sha256": "3e5252e83eed76deb023c8cee9fae098c16c196ac46ee4d6bdd464c9a1d0752d",
+      "size": 214900
+    },
+    "root/LICENSE.txt_docs.md": {
+      "sha256": "f2534019520db688c8b3dd34d453d14966a19dcadbb51c3ba3ed34f7322f95b8",
+      "size": 1572
+    },
+    "root/websocketStack.ts_kw.md": {
+      "sha256": "d25ce1e404684ad4fcef9fc92c1866cdb3ea99dab78f48e1d579d860776030f7",
+      "size": 553
+    },
+    "root/sst.config.ts_docs.md": {
+      "sha256": "f73568d787e4070656b98010ead416098f828999d9bb3125dedd03461c672d36",
+      "size": 4521
+    },
+    "root/tsconfig.json_docs.md": {
+      "sha256": "7651d603b9042d11711ac27df59ee321d5aed57cccd06bc26251e87d0aaeed86",
+      "size": 949
+    },
+    "root/package.json_kw.md": {
+      "sha256": "94ec7c6a985847bcba570870f39c32d7d132721f1a51d191319e16b9da578a18",
+      "size": 245
+    },
+    "root/cdk.context.json_kw.md": {
+      "sha256": "16a5208df7812683965af93d47f9fa33e6f379d35e5f3adee33c96d537a47321",
+      "size": 297
+    },
+    "root/cdk.context.json_docs.md": {
+      "sha256": "35551e4a0ae21af2bdec2e371e598ad53361b9e85db6df96028ebc7e00339c2d",
+      "size": 1017
+    },
+    "root/sst.config.ts_kw.md": {
+      "sha256": "23a58142524049a118fccbde5b0ae84650d704e11fa4a5077419b123d0a8b661",
+      "size": 2626
+    },
+    "root/LICENSE.txt_kw.md": {
+      "sha256": "34412b06c12b74b26fc1264baeb523dc30b50512e9ecf9c9d40e71319cbdc589",
+      "size": 2664
+    },
+    "root/index.md": {
+      "sha256": "acc7faf6d54e0f6a57fd04c5237edebf1c9541ef092c48a560371d2ae36c4a3b",
+      "size": 1271
+    },
+    "root/sub.md": {
+      "sha256": "0cc4f2157eb3b73c48c627ec429356eead137f766041cb15395815726a9b736d",
+      "size": 7832
+    },
+    "root/package.json_docs.md": {
+      "sha256": "32f4b1df1b965598a5c036296eecaa1ebf2dd0c16ca6f865c0e83794e4c8592c",
+      "size": 1383
+    },
+    "root/README.md_docs.md": {
+      "sha256": "3cd60b4070011a4ad070f79783a2c4831b42d7bbd9d2386e0cf6ac697041e3b5",
+      "size": 6197
+    },
+    "root/pnpm-lock.yaml_kw.md": {
+      "sha256": "e6638559b04506820a0a24efbb87813dca58228960a0f7dc598aff01140b39e8",
+      "size": 2544
+    },
+    "root/tsconfig.json_kw.md": {
+      "sha256": "996e85a41b267adc5b60e4ae9841dcb409e1b824a58687b57e56a9226a2efa25",
+      "size": 257
+    },
+    "root/websocketStack.ts_docs.md": {
+      "sha256": "e3f2d8e4723ec555a13e429d04a90b823c58fdc464587a31561d6d68acef1f20",
+      "size": 2849
+    }
+  },
+  "verification": {
+    "all_text_files_documented": true,
+    "all_folders_documented": true,
+    "global_files_created": true,
+    "no_errors": true
+  }
+}

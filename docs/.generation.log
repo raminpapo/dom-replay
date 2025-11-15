@@ -1,0 +1,215 @@
+Starting documentation generation...
+Processing: ./tsconfig.json
+  Created: docs/root/tsconfig.json_docs.md
+  Created: docs/root/tsconfig.json_kw.md
+Processing: ./sst.config.ts
+  Created: docs/root/sst.config.ts_docs.md
+  Created: docs/root/sst.config.ts_kw.md
+Processing: ./.gitignore
+  Created: docs/root/.gitignore_docs.md
+  Created: docs/root/.gitignore_kw.md
+Processing: ./package.json
+  Created: docs/root/package.json_docs.md
+  Created: docs/root/package.json_kw.md
+Processing: ./.env.example
+  Created: docs/root/.env.example_docs.md
+  Created: docs/root/.env.example_kw.md
+Processing: ./websocketStack.ts
+  Created: docs/root/websocketStack.ts_docs.md
+  Created: docs/root/websocketStack.ts_kw.md
+Processing: ./LICENSE.txt
+  Created: docs/root/LICENSE.txt_docs.md
+  Created: docs/root/LICENSE.txt_kw.md
+Processing: ./cdk.context.json
+  Created: docs/root/cdk.context.json_docs.md
+  Created: docs/root/cdk.context.json_kw.md
+Processing: ./README.md
+  Created: docs/root/README.md_docs.md
+  Created: docs/root/README.md_kw.md
+Processing: ./pnpm-lock.yaml
+  Created: docs/root/pnpm-lock.yaml_docs.md
+  Created: docs/root/pnpm-lock.yaml_kw.md
+Processing: ./nextjs/tsconfig.json
+  Created: docs/nextjs/tsconfig.json_docs.md
+  Created: docs/nextjs/tsconfig.json_kw.md
+Processing: ./nextjs/.gitignore
+  Created: docs/nextjs/.gitignore_docs.md
+  Created: docs/nextjs/.gitignore_kw.md
+Processing: ./nextjs/package.json
+  Created: docs/nextjs/package.json_docs.md
+  Created: docs/nextjs/package.json_kw.md
+Processing: ./nextjs/.eslintrc.json
+  Created: docs/nextjs/.eslintrc.json_docs.md
+  Created: docs/nextjs/.eslintrc.json_kw.md
+Processing: ./nextjs/components.json
+  Created: docs/nextjs/components.json_docs.md
+  Created: docs/nextjs/components.json_kw.md
+Processing: ./nextjs/next.config.mjs
+  Created: docs/nextjs/next.config.mjs_docs.md
+  Created: docs/nextjs/next.config.mjs_kw.md
+Processing: ./nextjs/middleware.ts
+  Created: docs/nextjs/middleware.ts_docs.md
+  Created: docs/nextjs/middleware.ts_kw.md
+Processing: ./nextjs/postcss.config.mjs
+  Created: docs/nextjs/postcss.config.mjs_docs.md
+  Created: docs/nextjs/postcss.config.mjs_kw.md
+Processing: ./nextjs/pnpm-lock.yaml
+  Created: docs/nextjs/pnpm-lock.yaml_docs.md
+  Created: docs/nextjs/pnpm-lock.yaml_kw.md
+Processing: ./nextjs/tailwind.config.ts
+  Created: docs/nextjs/tailwind.config.ts_docs.md
+  Created: docs/nextjs/tailwind.config.ts_kw.md
+Processing: ./nextjs/sst-env.d.ts
+  Created: docs/nextjs/sst-env.d.ts_docs.md
+  Created: docs/nextjs/sst-env.d.ts_kw.md
+Processing: ./nextjs/app/layout.tsx
+  Created: docs/nextjs/app/layout.tsx_docs.md
+  Created: docs/nextjs/app/layout.tsx_kw.md
+Processing: ./nextjs/app/page.tsx
+  Created: docs/nextjs/app/page.tsx_docs.md
+  Created: docs/nextjs/app/page.tsx_kw.md
+Processing: ./nextjs/app/types.ts
+  Created: docs/nextjs/app/types.ts_docs.md
+  Created: docs/nextjs/app/types.ts_kw.md
+Processing: ./nextjs/app/globals.css
+  Created: docs/nextjs/app/globals.css_docs.md
+  Created: docs/nextjs/app/globals.css_kw.md
+Processing: ./nextjs/app/[symbol]/domClient.tsx
+  Created: docs/nextjs/app/[symbol]/domClient.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/domClient.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/time-picker-demo.tsx
+  Created: docs/nextjs/app/[symbol]/time-picker-demo.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/time-picker-demo.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/dom.tsx
+  Created: docs/nextjs/app/[symbol]/dom.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/dom.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/instruments.ts
+  Created: docs/nextjs/app/[symbol]/instruments.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/instruments.ts_kw.md
+Processing: ./nextjs/app/[symbol]/definitions.ts
+  Created: docs/nextjs/app/[symbol]/definitions.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/definitions.ts_kw.md
+Processing: ./nextjs/app/[symbol]/page.tsx
+  Created: docs/nextjs/app/[symbol]/page.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/page.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/modal.tsx
+  Created: docs/nextjs/app/[symbol]/modal.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/modal.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/instrumentBox.tsx
+  Created: docs/nextjs/app/[symbol]/instrumentBox.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/instrumentBox.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/accountValue.tsx
+  Created: docs/nextjs/app/[symbol]/accountValue.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/accountValue.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/hooks/useWebSocketConnection.ts
+  Created: docs/nextjs/app/[symbol]/hooks/useWebSocketConnection.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/hooks/useWebSocketConnection.ts_kw.md
+Processing: ./nextjs/app/[symbol]/hooks/useDomScroll.ts
+  Created: docs/nextjs/app/[symbol]/hooks/useDomScroll.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/hooks/useDomScroll.ts_kw.md
+Processing: ./nextjs/app/[symbol]/utils/highest.ts
+  Created: docs/nextjs/app/[symbol]/utils/highest.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/utils/highest.ts_kw.md
+Processing: ./nextjs/app/[symbol]/utils/lowest.ts
+  Created: docs/nextjs/app/[symbol]/utils/lowest.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/utils/lowest.ts_kw.md
+Processing: ./nextjs/app/[symbol]/priceRow/priceRow.tsx
+  Created: docs/nextjs/app/[symbol]/priceRow/priceRow.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/priceRow/priceRow.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/priceRow/depth.tsx
+  Created: docs/nextjs/app/[symbol]/priceRow/depth.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/priceRow/depth.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/priceRow/price.tsx
+  Created: docs/nextjs/app/[symbol]/priceRow/price.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/priceRow/price.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/priceRow/marketOrders.tsx
+  Created: docs/nextjs/app/[symbol]/priceRow/marketOrders.tsx_docs.md
+  Created: docs/nextjs/app/[symbol]/priceRow/marketOrders.tsx_kw.md
+Processing: ./nextjs/app/[symbol]/reducer/updateInitial.ts
+  Created: docs/nextjs/app/[symbol]/reducer/updateInitial.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/reducer/updateInitial.ts_kw.md
+Processing: ./nextjs/app/[symbol]/reducer/reducer.ts
+  Created: docs/nextjs/app/[symbol]/reducer/reducer.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/reducer/reducer.ts_kw.md
+Processing: ./nextjs/app/[symbol]/reducer/executeTrade.ts
+  Created: docs/nextjs/app/[symbol]/reducer/executeTrade.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/reducer/executeTrade.ts_kw.md
+Processing: ./nextjs/app/[symbol]/reducer/sellLimit.ts
+  Created: docs/nextjs/app/[symbol]/reducer/sellLimit.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/reducer/sellLimit.ts_kw.md
+Processing: ./nextjs/app/[symbol]/reducer/bidLimit.ts
+  Created: docs/nextjs/app/[symbol]/reducer/bidLimit.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/reducer/bidLimit.ts_kw.md
+Processing: ./nextjs/app/[symbol]/reducer/updateDepth.ts
+  Created: docs/nextjs/app/[symbol]/reducer/updateDepth.ts_docs.md
+  Created: docs/nextjs/app/[symbol]/reducer/updateDepth.ts_kw.md
+Processing: ./nextjs/lib/utils.ts
+  Created: docs/nextjs/lib/utils.ts_docs.md
+  Created: docs/nextjs/lib/utils.ts_kw.md
+Processing: ./nextjs/components/ui/popover.tsx
+  Created: docs/nextjs/components/ui/popover.tsx_docs.md
+  Created: docs/nextjs/components/ui/popover.tsx_kw.md
+Processing: ./nextjs/components/ui/input.tsx
+  Created: docs/nextjs/components/ui/input.tsx_docs.md
+  Created: docs/nextjs/components/ui/input.tsx_kw.md
+Processing: ./nextjs/components/ui/calendar.tsx
+  Created: docs/nextjs/components/ui/calendar.tsx_docs.md
+  Created: docs/nextjs/components/ui/calendar.tsx_kw.md
+Processing: ./nextjs/components/ui/button.tsx
+  Created: docs/nextjs/components/ui/button.tsx_docs.md
+  Created: docs/nextjs/components/ui/button.tsx_kw.md
+Processing: ./nextjs/components/ui/dialog.tsx
+  Created: docs/nextjs/components/ui/dialog.tsx_docs.md
+  Created: docs/nextjs/components/ui/dialog.tsx_kw.md
+Processing: ./nextjs/components/ui/select.tsx
+  Created: docs/nextjs/components/ui/select.tsx_docs.md
+  Created: docs/nextjs/components/ui/select.tsx_kw.md
+Processing: ./nextjs/components/ui/time-picker-utils.tsx
+  Created: docs/nextjs/components/ui/time-picker-utils.tsx_docs.md
+  Created: docs/nextjs/components/ui/time-picker-utils.tsx_kw.md
+Processing: ./nextjs/components/ui/command.tsx
+  Created: docs/nextjs/components/ui/command.tsx_docs.md
+  Created: docs/nextjs/components/ui/command.tsx_kw.md
+Processing: ./nextjs/components/ui/time-picker-input.tsx
+  Created: docs/nextjs/components/ui/time-picker-input.tsx_docs.md
+  Created: docs/nextjs/components/ui/time-picker-input.tsx_kw.md
+Processing: ./nextjs/components/ui/label.tsx
+  Created: docs/nextjs/components/ui/label.tsx_docs.md
+  Created: docs/nextjs/components/ui/label.tsx_kw.md
+Processing: ./nextjs/public/site.webmanifest
+  Created: docs/nextjs/public/site.webmanifest_docs.md
+  Created: docs/nextjs/public/site.webmanifest_kw.md
+Processing: ./websocket/Cargo.lock
+  Created: docs/websocket/Cargo.lock_docs.md
+  Created: docs/websocket/Cargo.lock_kw.md
+Processing: ./websocket/.gitignore
+  Created: docs/websocket/.gitignore_docs.md
+  Created: docs/websocket/.gitignore_kw.md
+Processing: ./websocket/Cargo.toml
+  Created: docs/websocket/Cargo.toml_docs.md
+  Created: docs/websocket/Cargo.toml_kw.md
+Processing: ./websocket/src/handle_default.rs
+  Created: docs/websocket/src/handle_default.rs_docs.md
+  Created: docs/websocket/src/handle_default.rs_kw.md
+Processing: ./websocket/src/lib.rs
+  Created: docs/websocket/src/lib.rs_docs.md
+  Created: docs/websocket/src/lib.rs_kw.md
+Processing: ./websocket/src/utils.rs
+  Created: docs/websocket/src/utils.rs_docs.md
+  Created: docs/websocket/src/utils.rs_kw.md
+Processing: ./websocket/src/main.rs
+  Created: docs/websocket/src/main.rs_docs.md
+  Created: docs/websocket/src/main.rs_kw.md
+Processing: ./websocket/src/handle_default/get_data.rs
+  Created: docs/websocket/src/handle_default/get_data.rs_docs.md
+  Created: docs/websocket/src/handle_default/get_data.rs_kw.md
+Processing: ./websocket/src/handle_default/send_data.rs
+  Created: docs/websocket/src/handle_default/send_data.rs_docs.md
+  Created: docs/websocket/src/handle_default/send_data.rs_kw.md
+Processing: ./local_helpers/get_instruments.py
+  Created: docs/local_helpers/get_instruments.py_docs.md
+  Created: docs/local_helpers/get_instruments.py_kw.md
+
+Completed!
+Files processed: 70
+Documentation files created: 140

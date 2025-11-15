@@ -1,0 +1,166 @@
+# priceRow.tsx - Source Code Documentation
+
+## File Metadata
+
+**File Path:** `./nextjs/app/[symbol]/priceRow/priceRow.tsx`
+**File Name:** priceRow.tsx
+**File Size:** 2,273 bytes
+**Lines of Code:** 78
+**Language:** TypeScript (React)
+**Extension:** .tsx
+**SHA256:** `a4963f8e002bd65da296b85384bbc239e6d2456b87fe15f1274149d5dc946acd`
+
+## Complete Source Code
+
+```typescript
+
+import Depth from "./depth"
+import Price from "./price"
+import React, { useCallback } from "react"
+import { ReducerAction, State } from "../../types"
+export const PriceRow = ({
+  state,
+  dispatch,
+  number,
+}: {
+  state: State
+  dispatch: React.Dispatch<ReducerAction>
+  number: string
+}) => {
+  const priceNumber = parseFloat(number);
+  const limitOrder =
+    state.bidLimitOrder === priceNumber
+      ? "B"
+      : state.offerLimitOrder === priceNumber
+      ? "S"
+      : ""
+
+  // const priceLength = 2
+  // const decimalPrice = priceDecimalFn(priceNumber)
+  // const fixedString = decimalPrice.toFixed(priceLength)
+
+  const bidClick = useCallback(() => {
+    dispatch({ type: "BID_LIMIT", payload: priceNumber })
+  }, [dispatch, priceNumber])
+
+  const offerClick = useCallback(() => {
+    dispatch({ type: "SELL_LIMIT", payload: priceNumber })
+  }, [dispatch, priceNumber])
+
+  const borderColor =
+    state.trade.side === 66 ? "border-blue-500" : "border-red-500"
+  const tradeBorder =
+    priceNumber === Number(state.trade.price)
+      ? `border-[3px] -ml-2.5 pl-5 -mr-1.5 relative z-20 ${borderColor}`
+      : "border-[3px] -m-1.5 pl-4 border-transparent"
+
+      const higher = state.highest !== null && priceNumber > Number(state.highest) + state.increment
+      const lower = state.lowest !== null && priceNumber < Number(state.lowest) - state.increment
+
+  return (
+    <div className={`grid grid-flow-col ${tradeBorder}`}>
+      <Price priceNumber={priceNumber} increment={state.increment} />
+      <Depth
+        limits={state.bids[priceNumber]}
+        limitOrder={limitOrder}
+        higherLower={higher}
+        onClick={bidClick}
+        isBid={true}
+      />
+    
+      <div className="flex relative flex-row -ml-4">
+        <div className={`absolute right-0 mr-1 text-red-500`}>
+          {state.marketSells[priceNumber]}
+        </div>
+      </div>
+      <div className="flex relative flex-row mr-2">
+        <div className={`ml-1 w-4 text-blue-500`}>
+          {state.marketBuys[priceNumber]}
+        </div>
+      </div>
+
+      <Depth
+        limits={state.offers[priceNumber]}
+        limitOrder={limitOrder}
+        onClick={offerClick}
+        higherLower={lower}
+        isBid={false}
+      />
+    </div>
+  )
+}
+
+export default React.memo(PriceRow)
+
+```
+
+## High-Level Overview
+
+This module is part of the DOM Replay project, which provides depth-of-market visualization and replay functionality for financial instruments.
+
+### Purpose
+
+This file contributes to the overall functionality of the DOM Replay project.
+
+## Code Analysis
+
+### Imports and Dependencies
+
+This file imports:
+- `react`
+- `../../types`
+- `./depth`
+- `./price`
+
+### Functions and Methods
+
+Functions defined:
+- `PriceRow()`
+
+### Types and Interfaces
+
+No type definitions detected.
+
+## Detailed Walkthrough
+
+This file contains 79 lines of code implementing the functionality described above. Key sections include imports, type definitions, logic implementation, and exports.
+
+## Usage Examples
+
+This code is used as part of the larger DOM Replay application. It integrates with other modules to provide complete functionality.
+
+## Performance Considerations
+
+This code uses reducer patterns for state management, providing predictable and efficient state updates.
+
+## Security Notes
+
+No obvious security concerns detected. Follow general secure coding practices.
+
+## Related Files
+
+- Files in `./nextjs/app/[symbol]/priceRow/`
+- `../../types` (relative import)
+- `./depth` (relative import)
+- `./price` (relative import)
+
+## Testing
+
+To test changes to this file:
+1. Make modifications
+2. Run the development server
+3. Verify functionality in the UI or through automated tests
+
+## How to Run
+
+This file is part of the application and runs as part of the build/runtime process:
+
+```bash
+# For Next.js frontend
+cd nextjs
+pnpm dev
+
+# For Rust websocket
+cd websocket
+cargo run
+```
